@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Les trends TikTok du moment adaptées au groupement féminin MMJ, filtrables par catégorie (U13F, U15F, U18F, Seniors F) et par moment de la semaine.">
+<meta name="theme-color" content="#EAEEE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1512" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Radar Trends MMJ">
+<meta property="og:description" content="Les formats TikTok qui tournent en ce moment, filtrés par catégorie et par moment de la semaine.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%A1%3C/text%3E%3C/svg%3E">
+<title>Radar Trends MMJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    --ground: #EAEEE7;
+    --surface: #FFFFFF;
+    --surface-2: #F3F6F0;
+    --ink: #14201A;
+    --ink-2: #4F5D52;
+    --ink-3: #7A8A7D;
+    --line: #D3DBCE;
+    --line-strong: #B6C2B1;
+    --accent: #A9540A;
+    --accent-soft: #F8E9D2;
+    --hot: #B93F1C;
+    --hot-soft: #F9E3DA;
+    --rise: #206E7E;
+    --rise-soft: #DAEBEF;
+    --safe-ink: #2F6B3E;
+    --safe-soft: #DEEBE1;
+    --shadow: 0 1px 2px rgba(20,32,26,.05), 0 10px 26px -14px rgba(20,32,26,.22);
+    --focus: #1F6FEB;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0E1512;
+      --surface: #16201B;
+      --surface-2: #1C2721;
+      --ink: #E7EEE6;
+      --ink-2: #A3B3A6;
+      --ink-3: #7C8C7F;
+      --line: #27332C;
+      --line-strong: #3A4A3F;
+      --accent: #F0A93E;
+      --accent-soft: #38290F;
+      --hot: #F1855D;
+      --hot-soft: #3A1D13;
+      --rise: #71C3D2;
+      --rise-soft: #10272D;
+      --safe-ink: #7FC38E;
+      --safe-soft: #142A1A;
+      --shadow: 0 1px 2px rgba(0,0,0,.45), 0 12px 30px -16px rgba(0,0,0,.7);
+      --focus: #7FB4FF;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #0E1512;
+    --surface: #16201B;
+    --surface-2: #1C2721;
+    --ink: #E7EEE6;
+    --ink-2: #A3B3A6;
+    --ink-3: #7C8C7F;
+    --line: #27332C;
+    --line-strong: #3A4A3F;
+    --accent: #F0A93E;
+    --accent-soft: #38290F;
+    --hot: #F1855D;
+    --hot-soft: #3A1D13;
+    --rise: #71C3D2;
+    --rise-soft: #10272D;
+    --safe-ink: #7FC38E;
+    --safe-soft: #142A1A;
+    --shadow: 0 1px 2px rgba(0,0,0,.45), 0 12px 30px -16px rgba(0,0,0,.7);
+    --focus: #7FB4FF;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  .wrap.tail { padding-bottom: 72px; }
+
+  .mono {
+    font-family: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+    font-size: .72rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- header ---------- */
+  header.masthead {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 44px 0 26px;
+    border-bottom: 1px solid var(--line);
+  }
+  .eyebrow {
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .eyebrow::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+  h1 {
+    font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    font-variation-settings: "wdth" 88, "opsz" 72;
+    font-weight: 800;
+    font-size: clamp(2.3rem, 7vw, 4rem);
+    line-height: .96;
+    letter-spacing: -.025em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .lead {
+    max-width: 62ch;
+    color: var(--ink-2);
+    margin: 0;
+    font-size: 1.02rem;
+  }
+  .stamps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    color: var(--ink-3);
+    margin-top: 2px;
+  }
+  .stamps b { color: var(--ink-2); font-weight: 500; }
+
+  /* ---------- filters ---------- */
+  .console {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--ground);
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 22px;
+  }
+  .console-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 14px 20px 12px;
+  }
+  .filter-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .filter-row::-webkit-scrollbar { display: none; }
+  .row-label {
+    color: var(--ink-3);
+    flex: 0 0 auto;
+    width: 68px;
+  }
+  .chip {
+    flex: 0 0 auto;
+    font: inherit;
+    font-size: .84rem;
+    font-weight: 500;
+    color: var(--ink-2);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 13px;
+    cursor: pointer;
+    transition: background .12s ease, color .12s ease, border-color .12s ease;
+    white-space: nowrap;
+  }
+  .chip:hover { border-color: var(--line-strong); color: var(--ink); }
+  .chip[aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--surface);
+  }
+  .chip.reset[aria-pressed="true"] {
+    background: var(--surface);
+    border-color: var(--line-strong);
+    color: var(--ink);
+  }
+  .console-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-top: 10px;
+    margin-top: 8px;
+    border-top: 1px dashed var(--line);
+  }
+  .search {
+    flex: 1 1 auto;
+    max-width: 320px;
+    font: inherit;
+    font-size: .88rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 11px;
+  }
+  .search::placeholder { color: var(--ink-3); }
+  .count { color: var(--ink-3); flex: 0 0 auto; }
+  .count b {
+    color: var(--ink);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+  }
+
+  :where(button, input, a):focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  /* ---------- cards ---------- */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(318px, 1fr));
+    gap: 18px;
+    align-items: start;
+  }
+  article.trend {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 18px 16px;
+    box-shadow: var(--shadow);
+    animation: pop .22s ease both;
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    article.trend { animation: none; }
+    .chip { transition: none; }
+  }
+  .trend-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .status {
+    font-family: "DM Mono", ui-monospace, monospace;
+    font-size: .66rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 5px;
+  }
+  .status.chaude { background: var(--hot-soft); color: var(--hot); }
+  .status.monte  { background: var(--rise-soft); color: var(--rise); }
+  .status.sure   { background: var(--safe-soft); color: var(--safe-ink); }
+  .seen { color: var(--ink-3); font-size: .68rem; }
+
+  h2.trend-name {
+    font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    font-variation-settings: "wdth" 92, "opsz" 24;
+    font-weight: 700;
+    font-size: 1.24rem;
+    line-height: 1.15;
+    letter-spacing: -.015em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .sound {
+    display: flex;
+    gap: 7px;
+    align-items: baseline;
+    color: var(--accent);
+    font-family: "DM Mono", ui-monospace, monospace;
+    font-size: .74rem;
+    line-height: 1.4;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .sound span:first-child { flex: 0 0 auto; }
+  .principe { margin: 0; color: var(--ink-2); font-size: .93rem; }
+  .terrain {
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 12px 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .terrain .mono { color: var(--ink-3); font-size: .64rem; letter-spacing: .12em; }
+  .terrain p { margin: 0; font-size: .92rem; }
+  .trend-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 4px;
+  }
+  .tag {
+    font-family: "DM Mono", ui-monospace, monospace;
+    font-size: .66rem;
+    letter-spacing: .04em;
+    padding: 3px 8px;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    color: var(--ink-2);
+  }
+  .tag.moment { background: var(--surface-2); border-color: transparent; color: var(--ink-3); }
+  .tag.time { margin-left: auto; border: 0; color: var(--ink-3); padding-right: 0; }
+
+  .empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--ink-3);
+    border: 1px dashed var(--line-strong);
+    border-radius: 14px;
+  }
+  .empty strong { display: block; color: var(--ink); font-size: 1.05rem; margin-bottom: 6px; font-weight: 600; }
+
+  /* ---------- footer ---------- */
+  footer.notes {
+    margin-top: 46px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 26px;
+  }
+  footer.notes h3 {
+    font-family: "DM Mono", ui-monospace, monospace;
+    font-size: .68rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 8px;
+    font-weight: 500;
+  }
+  footer.notes p { margin: 0 0 8px; color: var(--ink-2); font-size: .9rem; }
+  footer.notes p:last-child { margin-bottom: 0; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 0 16px; }
+    .wrap.tail { padding-bottom: 56px; }
+    .console-inner { padding: 12px 16px 10px; }
+    header.masthead { padding-top: 30px; }
+    .row-label { display: none; }
+    .console-foot { flex-direction: column; align-items: stretch; }
+    .search { max-width: none; }
+    .count { text-align: right; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="eyebrow mono">Groupement féminin MMJ · Commission com'</div>
+    <h1>Radar Trends MMJ</h1>
+    <p class="lead">Les formats TikTok qui tournent en ce moment, filtrés par catégorie et par moment de la semaine. Chaque fiche dit ce que ça donne chez nous, avec nos joueuses et notre terrain.</p>
+    <div class="stamps mono">
+      <span>Veille du <b>26 août 2026</b></span>
+      <span>Prochaine mise à jour <b>lundi</b></span>
+      <span><b id="totalCount">24</b> formats en base</span>
+    </div>
+  </header>
+</div>
+
+<div class="console">
+  <div class="console-inner">
+    <div class="filter-row" role="group" aria-label="Filtrer par catégorie">
+      <span class="row-label mono">Catégorie</span>
+      <button class="chip reset" data-group="cat" data-value="" aria-pressed="true">Toutes</button>
+      <button class="chip" data-group="cat" data-value="U13F" aria-pressed="false">U13F</button>
+      <button class="chip" data-group="cat" data-value="U15F" aria-pressed="false">U15F</button>
+      <button class="chip" data-group="cat" data-value="U18F" aria-pressed="false">U18F</button>
+      <button class="chip" data-group="cat" data-value="SF" aria-pressed="false">Seniors F</button>
+    </div>
+    <div class="filter-row" role="group" aria-label="Filtrer par moment">
+      <span class="row-label mono">Moment</span>
+      <button class="chip reset" data-group="moment" data-value="" aria-pressed="true">Tous</button>
+      <button class="chip" data-group="moment" data-value="Avant-match" aria-pressed="false">Avant-match</button>
+      <button class="chip" data-group="moment" data-value="Vestiaire" aria-pressed="false">Vestiaire</button>
+      <button class="chip" data-group="moment" data-value="Entraînement" aria-pressed="false">Entraînement</button>
+      <button class="chip" data-group="moment" data-value="Match" aria-pressed="false">Match</button>
+      <button class="chip" data-group="moment" data-value="Déplacement" aria-pressed="false">Déplacement</button>
+      <button class="chip" data-group="moment" data-value="Hors terrain" aria-pressed="false">Hors terrain</button>
+    </div>
+    <div class="filter-row" role="group" aria-label="Filtrer par fraîcheur">
+      <span class="row-label mono">Fraîcheur</span>
+      <button class="chip reset" data-group="statut" data-value="" aria-pressed="true">Tout</button>
+      <button class="chip" data-group="statut" data-value="chaude" aria-pressed="false">Trend chaude</button>
+      <button class="chip" data-group="statut" data-value="monte" aria-pressed="false">Qui monte</button>
+      <button class="chip" data-group="statut" data-value="sure" aria-pressed="false">Valeur sûre</button>
+    </div>
+    <div class="console-foot">
+      <input class="search" id="search" type="search" placeholder="Chercher un format, un son, un mot…" aria-label="Chercher dans les trends">
+      <span class="count mono"><b id="shown">24</b> formats affichés</span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap tail">
+
+  <main class="grid" id="grid"></main>
+
+  <footer class="notes">
+    <div>
+      <h3>Droit à l'image</h3>
+      <p>Trois catégories sur quatre sont mineures. On ne publie une joueuse identifiable que si l'autorisation parentale de la saison en cours est signée — et la liste de celles qui ne l'ont pas doit être connue de la personne qui filme, pas seulement du secrétariat.</p>
+      <p>Aucun nom de famille, aucune indication d'horaire ou de lieu d'entraînement dans les vidéos des catégories jeunes.</p>
+    </div>
+    <div>
+      <h3>Comment lire les fiches</h3>
+      <p><b>Trend chaude</b> : elle tourne en ce moment, elle a une durée de vie de deux à trois semaines. À faire vite ou pas du tout.</p>
+      <p><b>Qui monte</b> : repérée récemment, encore peu utilisée par les clubs. Le meilleur rapport effort / vues.</p>
+      <p><b>Valeur sûre</b> : format qui marche toute l'année en sport, indépendamment des modes. C'est la base du calendrier.</p>
+    </div>
+    <div>
+      <h3>Les trois règles maison</h3>
+      <p>Le son fait la moitié du travail : on prend le son original de la trend dans TikTok, jamais une musique ajoutée au montage.</p>
+      <p>Filmer à la verticale, 3 à 12 secondes, une seule idée par vidéo.</p>
+      <p>Publier dans les 48 h après le tournage. Une vidéo de match publiée le mercredi ne vit pas.</p>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+const TRENDS = [
+  {
+    nom: "Le Bob",
+    statut: "chaude", vue: "24 août",
+    son: "FREAKED OUT — Fat Papi & prodshushy",
+    principe: "Trois ou quatre problèmes listés à l'écran, la même réponse à chaque fois, mouvements de tête calés sur le beat et réaction qui monte.",
+    terrain: "« Comment survivre à un mardi soir de janvier » : 1. il pleut, 2. il fait 4°, 3. le terrain est gras. Même réponse aux trois, le groupe qui entre sur le terrain en dansant.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Entraînement","Avant-match"], temps: "5 min"
+  },
+  {
+    nom: "Ça peut être un mois",
+    statut: "chaude", vue: "22 août",
+    son: "Could be one month, could be two months…",
+    principe: "Montage rétrospectif d'une histoire, photo par photo, sur un texte qui égrène le temps qui passe.",
+    terrain: "La saison d'une catégorie en quinze photos : premier entraînement d'août, premier match, premier but, la photo d'équipe de fin. À garder pour un temps fort — fin de phase, dernier match, montée.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Hors terrain"], temps: "20 min"
+  },
+  {
+    nom: "Connexion mentale",
+    statut: "chaude", vue: "24 août",
+    son: "son original",
+    principe: "Deux personnes répondent en même temps sans se concerter. On compte les réponses identiques.",
+    terrain: "La gardienne et la défenseure centrale, ou deux joueuses qui jouent ensemble depuis cinq ans. « Le pire échauffement ? » « Qui chante le plus dans le vestiaire ? » Chez les U13F, questions simples et rythme rapide.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Vestiaire","Entraînement"], temps: "10 min"
+  },
+  {
+    nom: "Le plan qui s'élève",
+    statut: "chaude", vue: "20 août",
+    son: "Oh well, whatever, nevermind — Nirvana",
+    principe: "Quelqu'un allongé, immobile. La caméra monte lentement et révèle le décor autour.",
+    terrain: "Une joueuse allongée au rond central après l'entraînement, la caméra s'élève et découvre le terrain vide sous les projecteurs. Le plus beau plan de votre saison, et il coûte deux minutes.",
+    cats: ["U15F","U18F","SF"], moments: ["Entraînement","Match"], temps: "5 min"
+  },
+  {
+    nom: "Comment m'invoquer",
+    statut: "chaude", vue: "24 août",
+    son: "son tendance du moment",
+    principe: "Une main tend un objet vers la caméra, transition, la personne apparaît — comme si l'objet l'avait fait venir.",
+    terrain: "Un ballon, un maillot, un paquet de chamallows d'après-match. Version équipe : quatre objets, quatre joueuses qui apparaissent l'une après l'autre. La trend s'appelle aussi « how to kidnap me » — gardez la version « invoquer » pour les catégories jeunes.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Vestiaire","Entraînement"], temps: "10 min"
+  },
+  {
+    nom: "Tu préfères",
+    statut: "chaude", vue: "23 août",
+    son: "son original",
+    principe: "Enchaînement de dilemmes absurdes, joués en lip sync avec un acting très exagéré.",
+    terrain: "« Tu préfères marquer contre ton camp en finale, ou rater un péno à l'entraînement devant tout le monde ? » Écrivez les six questions avant de filmer, sinon ça s'enlise.",
+    cats: ["U15F","U18F","SF"], moments: ["Vestiaire","Déplacement"], temps: "15 min"
+  },
+  {
+    nom: "Je ferais tout pour toi",
+    statut: "chaude", vue: "21 août",
+    son: "son original",
+    principe: "A jure qu'elle ferait n'importe quoi pour B. B demande une chose banale. A s'en va.",
+    terrain: "La coach : « Je ferais tout pour cette équipe. » La capitaine : « Ranger les buts ? » La coach s'en va. Marche aussi avec les parents et le covoiturage du dimanche.",
+    cats: ["U18F","SF"], moments: ["Entraînement","Hors terrain"], temps: "10 min"
+  },
+  {
+    nom: "Acting",
+    statut: "chaude", vue: "24 août",
+    son: "son original",
+    principe: "La même réplique rejouée avec une émotion différente à chaque prise.",
+    terrain: "« Il reste cinq minutes. » Dit par la gardienne qui mène 1-0, par l'attaquante menée 0-3, par la remplaçante qui n'est pas rentrée, par la coach. Quatre visages, quatre émotions, une seule phrase.",
+    cats: ["U15F","U18F","SF"], moments: ["Match","Vestiaire"], temps: "10 min"
+  },
+  {
+    nom: "L'emoji qu'on mérite",
+    statut: "chaude", vue: "19 août",
+    son: "original sound — charles (carrousel)",
+    principe: "Comparaison en carrousel : l'emoji standard qu'on a, et celui qu'on mériterait vraiment.",
+    terrain: "Un poste par image. Gardienne : le gant, puis la super-héroïne. Latérale : la coureuse, puis le TGV. C'est le format le moins cher de toute la liste et il tourne très bien.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Hors terrain"], temps: "5 min"
+  },
+  {
+    nom: "Oui ou non, sans débattre",
+    statut: "chaude", vue: "22 août",
+    son: "son original — camillaalash",
+    principe: "Interview en rafale. La personne ne peut répondre que par oui ou par non, aucune justification autorisée.",
+    terrain: "Trente secondes avec la coach ou la capitaine. « On gagne le derby ? » « T'as déjà séché un entraînement ? » « Les U18 battent les Seniors au toro ? » Le silence gêné vaut de l'or.",
+    cats: ["U15F","U18F","SF"], moments: ["Vestiaire","Déplacement"], temps: "10 min"
+  },
+  {
+    nom: "Reportage Netflix",
+    statut: "chaude", vue: "20 août",
+    son: "On a Mission — Duomo",
+    principe: "Esthétique de documentaire sombre, musique grave et regards lourds, appliqués à une galère parfaitement banale.",
+    terrain: "Le lavage des maillots. Le gonflage des ballons avant l'entraînement. Le covoiturage du dimanche 7 h 30. Plans serrés, ralenti, visages fermés. Plus c'est sérieux, plus c'est drôle.",
+    cats: ["U15F","U18F","SF"], moments: ["Déplacement","Hors terrain"], temps: "20 min"
+  },
+  {
+    nom: "J'ai enfin compris",
+    statut: "monte", vue: "24 août",
+    son: "original sound — jaydenosns",
+    principe: "Texte à l'écran « j'ai enfin compris… », un temps de suspense, puis une transition rapide qui révèle la réponse.",
+    terrain: "« J'ai enfin compris pourquoi on est nulles le dimanche à 11 h » → transition → le réveil qui sonne à 7 h 30. Format à recycler toute la saison, il en existe une version par catégorie.",
+    cats: ["U18F","SF"], moments: ["Hors terrain","Avant-match"], temps: "10 min"
+  },
+  {
+    nom: "Une victoire reste une victoire",
+    statut: "monte", vue: "18 août",
+    son: "original sound — marimiqadzze",
+    principe: "On part d'une situation frustrante, puis on révèle l'avantage inattendu qui en sort.",
+    terrain: "« On a perdu 4-1 » → « mais on a marqué notre premier but de la saison » → l'explosion du banc. Le format parfait pour une catégorie qui prend des roustes sans jamais rien lâcher.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Match"], temps: "10 min"
+  },
+  {
+    nom: "Je prends beaucoup de photos",
+    statut: "monte", vue: "18 août",
+    son: "I Take a Lot of Pictures x Futile Devices",
+    principe: "Carrousel de photos existantes, sans effort de production. On vide la pellicule.",
+    terrain: "La pellicule d'une saison. Les photos ratées comptent double : le but flou, la photo de groupe où personne ne regarde l'objectif, le bus à 6 h du matin.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Hors terrain","Déplacement"], temps: "10 min"
+  },
+  {
+    nom: "Nos deux dimanches",
+    statut: "monte", vue: "17 août",
+    son: "original sound — Daryl Hall & John Oates",
+    principe: "Deux routines filmées en parallèle, montées en alternance pour maximiser le contraste.",
+    terrain: "Le dimanche d'une Senior — le boulot de la veille, les enfants, le sac préparé à minuit — face au dimanche d'une U13F que son père dépose avec le sac sur l'épaule. Deux catégories dans une seule vidéo, c'est ce qui fait circuler la vidéo entre les familles.",
+    cats: ["U13F","SF"], moments: ["Hors terrain","Avant-match"], temps: "30 min"
+  },
+  {
+    nom: "Je te l'ai jamais dit mais",
+    statut: "monte", vue: "16 août",
+    son: "sans son spécifique, texte à l'écran",
+    principe: "Dialogue à deux qui escalade : chaque nouvelle demande est plus absurde que la précédente.",
+    terrain: "« Je t'ai jamais dit mais je te préfère quand tu joues à droite. » Elle revient, elle joue à droite. « En fait, avec les cheveux attachés. » Et ainsi de suite jusqu'à l'absurde — chasuble à l'envers, protège-tibias par-dessus.",
+    cats: ["U15F","U18F","SF"], moments: ["Entraînement"], temps: "15 min"
+  },
+  {
+    nom: "L'entrée sur le terrain",
+    statut: "sure",
+    son: "le son du moment, ou l'ambiance brute",
+    principe: "Le tunnel walk. Caméra basse, marche arrière devant le groupe qui entre, ralenti léger.",
+    terrain: "Filmez-le une fois pour chaque catégorie en début de saison et ressortez-le toute l'année sur le son du moment. Caméra à hauteur de crampons, la personne qui filme marche à reculons — quelqu'un doit lui tenir l'épaule.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Avant-match"], temps: "5 min"
+  },
+  {
+    nom: "Le vestiaire après la victoire",
+    statut: "sure",
+    son: "aucun, on garde le son du vestiaire",
+    principe: "Chant, danse, téléphone posé sur un banc. Aucune mise en scène, aucun cadrage.",
+    terrain: "Laissez tourner et ne cadrez pas : c'est le seul format où le désordre fait la vue. Une règle non négociable — on filme après la poignée de main avec l'adversaire, jamais devant.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Vestiaire"], temps: "2 min"
+  },
+  {
+    nom: "Le ralenti technique",
+    statut: "sure",
+    son: "son tendance, sur le premier temps fort",
+    principe: "Un geste, un seul, filmé au ralenti et cadré serré. Trois secondes suffisent.",
+    terrain: "Une frappe, un contrôle orienté, un arrêt de la gardienne. Filmez au ralenti dès la prise — 60 images/seconde dans l'appareil photo, pas au montage, sinon c'est saccadé.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Entraînement","Match"], temps: "5 min"
+  },
+  {
+    nom: "Le commentaire dramatique",
+    statut: "sure",
+    son: "voix off enregistrée après coup",
+    principe: "Une voix de commentateur sportif posée sur une action parfaitement ordinaire.",
+    terrain: "Le toro de fin d'entraînement commenté comme une demi-finale de Ligue des champions. Les U13F adorent le faire elles-mêmes : donnez-leur le téléphone et laissez-les commenter, c'est meilleur que tout ce que vous écrirez.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Entraînement"], temps: "15 min"
+  },
+  {
+    nom: "Le défi qui se relance",
+    statut: "sure",
+    son: "son tendance du moment",
+    principe: "Un défi simple, reproductible chez soi, qu'on relance ensuite à quelqu'un d'autre.",
+    terrain: "Cible en lucarne, jonglage à la transversale, tir au but les yeux bandés. La clé : les U13F lancent le défi aux Seniors, qui répondent en vidéo la semaine suivante. C'est le format qui génère le plus de commentaires.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Entraînement"], temps: "20 min"
+  },
+  {
+    nom: "Micro ouvert",
+    statut: "sure",
+    son: "audio brut capté sur place",
+    principe: "Un micro sur une joueuse ou sur le banc, et on écoute ce qui se dit vraiment.",
+    terrain: "La coach pendant l'échauffement, la capitaine pendant la causerie, la gardienne pendant que le jeu est à l'autre bout. Coupez tout ce qui est tactique, gardez les trois phrases qui font rire.",
+    cats: ["U18F","SF"], moments: ["Match","Avant-match"], temps: "20 min"
+  },
+  {
+    nom: "Elles avaient 12 ans",
+    statut: "sure",
+    son: "son nostalgique du moment",
+    principe: "Avant / après. Une image d'archive, une image d'aujourd'hui, le même cadrage si possible.",
+    terrain: "La photo d'équipe de la première année du groupement face à celle d'aujourd'hui. Les U15F d'il y a trois ans qui sont les U18F d'aujourd'hui. C'est le contenu qui fait le plus réagir les parents et les anciennes.",
+    cats: ["U13F","U15F","U18F","SF"], moments: ["Hors terrain"], temps: "15 min"
+  },
+  {
+    nom: "La journée type",
+    statut: "sure",
+    son: "son doux, tendance du moment",
+    principe: "On suit une personne du réveil au coucher, en plans courts.",
+    terrain: "Une Senior un jour de match : le réveil, le boulot de la veille, la voiture, l'échauffement, le match, le retour. Le contraste avec ce que les gens voient du foot professionnel fait tout le contenu, sans qu'on ait besoin de le dire.",
+    cats: ["U18F","SF"], moments: ["Hors terrain","Avant-match"], temps: "45 min"
+  }
+];
+
+const LABELS = { chaude: "Trend chaude", monte: "Qui monte", sure: "Valeur sûre" };
+const CAT_LABEL = { U13F: "U13F", U15F: "U15F", U18F: "U18F", SF: "Seniors F" };
+
+const state = { cat: new Set(), moment: new Set(), statut: new Set(), q: "" };
+const grid = document.getElementById("grid");
+const shownEl = document.getElementById("shown");
+document.getElementById("totalCount").textContent = TRENDS.length;
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function card(t) {
+  const seen = t.vue ? `<span class="seen mono">Repérée le ${esc(t.vue)}</span>` : `<span class="seen mono">Marche toute l'année</span>`;
+  return `<article class="trend">
+    <div class="trend-top">
+      <span class="status ${t.statut}">${LABELS[t.statut]}</span>
+      ${seen}
+    </div>
+    <h2 class="trend-name">${esc(t.nom)}</h2>
+    <div class="sound"><span>&#9834;</span><span>${esc(t.son)}</span></div>
+    <p class="principe">${esc(t.principe)}</p>
+    <div class="terrain">
+      <span class="mono">Chez nous</span>
+      <p>${esc(t.terrain)}</p>
+    </div>
+    <div class="trend-foot">
+      ${t.cats.map(c => `<span class="tag">${CAT_LABEL[c]}</span>`).join("")}
+      ${t.moments.map(m => `<span class="tag moment">${esc(m)}</span>`).join("")}
+      <span class="tag time">${esc(t.temps)}</span>
+    </div>
+  </article>`;
+}
+
+function matches(t) {
+  if (state.cat.size && !t.cats.some(c => state.cat.has(c))) return false;
+  if (state.moment.size && !t.moments.some(m => state.moment.has(m))) return false;
+  if (state.statut.size && !state.statut.has(t.statut)) return false;
+  if (state.q) {
+    const hay = [t.nom, t.son, t.principe, t.terrain, ...t.moments, ...t.cats].join(" ").toLowerCase();
+    if (!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+
+function render() {
+  const list = TRENDS.filter(matches);
+  shownEl.textContent = list.length;
+  grid.innerHTML = list.length
+    ? list.map(card).join("")
+    : `<div class="empty"><strong>Aucun format avec ces filtres</strong>Enlevez un critère — ou regardez du côté des valeurs sûres, elles marchent pour toutes les catégories.</div>`;
+}
+
+document.querySelectorAll(".chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    const group = chip.dataset.group;
+    const value = chip.dataset.value;
+    const set = state[group];
+    if (value === "") {
+      set.clear();
+    } else {
+      set.has(value) ? set.delete(value) : set.add(value);
+    }
+    document.querySelectorAll(`.chip[data-group="${group}"]`).forEach(c => {
+      const v = c.dataset.value;
+      c.setAttribute("aria-pressed", v === "" ? String(set.size === 0) : String(set.has(v)));
+    });
+    render();
+  });
+});
+
+document.getElementById("search").addEventListener("input", e => {
+  state.q = e.target.value.trim().toLowerCase();
+  render();
+});
+
+render();
+</script>
+</body>
+</html>
